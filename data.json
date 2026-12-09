@@ -1,30 +1,11 @@
 [
   {
-    "title": "Zyrelyx Global AI Hackathon",
-    "link": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-    "location": "Online",
-    "online": true,
-    "deadline": "Dec 01 - 31, 2026",
-    "time_left": "23 days left",
-    "prize": "$15,000",
-    "themes": [
-      "Machine Learning/AI",
-      "Open Ended",
-      "Web"
-    ],
-    "organizer": "Zyrelyx",
-    "registrations": 638,
-    "invite_only": false,
-    "score": 10,
-    "reason": "AI hackathon with huge prize"
-  },
-  {
     "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
     "link": "https://ml-build-challenge-4.devpost.com/",
     "location": "Online",
     "online": true,
     "deadline": "Nov 01 - Dec 16, 2026",
-    "time_left": "8 days left",
+    "time_left": "7 days left",
     "prize": "$0",
     "themes": [
       "Beginner Friendly",
@@ -32,67 +13,29 @@
       "Social Good"
     ],
     "organizer": "ML Empowerment Foundation",
-    "registrations": 506,
+    "registrations": 532,
     "invite_only": false,
     "score": 10,
-    "reason": "Large prizes, beginner-friendly AI"
+    "reason": "Huge $250k prize, beginner-friendly AI"
   },
   {
-    "title": "HackTheFashion Global'26",
-    "link": "https://hackthefashion-global-26.devpost.com/",
+    "title": "Zyrelyx Global AI Hackathon",
+    "link": "https://zyrelyx-global-ai-hackathon.devpost.com/",
     "location": "Online",
     "online": true,
-    "deadline": "Dec 08 - 31, 2026",
-    "time_left": "23 days left",
-    "prize": "$5,000",
+    "deadline": "Dec 01 - 31, 2026",
+    "time_left": "22 days left",
+    "prize": "$15,000",
     "themes": [
-      "AR/VR",
-      "Beginner Friendly",
-      "Machine Learning/AI"
+      "Machine Learning/AI",
+      "Open Ended",
+      "Web"
     ],
-    "organizer": "AI SKILLS LAB KIET",
-    "registrations": 170,
+    "organizer": "Zyrelyx",
+    "registrations": 674,
     "invite_only": false,
     "score": 9,
-    "reason": "AI+high prize"
-  },
-  {
-    "title": "Arbiter Hacks V1",
-    "link": "https://arbiter-hacks-v1.devpost.com/",
-    "location": "Online",
-    "online": true,
-    "deadline": "Oct 20 - Dec 21, 2026",
-    "time_left": "13 days left",
-    "prize": "$7,800",
-    "themes": [
-      "Beginner Friendly",
-      "Machine Learning/AI",
-      "Open Ended"
-    ],
-    "organizer": "Arbiter ",
-    "registrations": 2014,
-    "invite_only": false,
-    "score": 8,
-    "reason": "Beginner-friendly + solid prize"
-  },
-  {
-    "title": "AI OpenBuild",
-    "link": "https://ai-openbuild.devpost.com/",
-    "location": "Online",
-    "online": true,
-    "deadline": "Nov 05 - Dec 10, 2026",
-    "time_left": "3 days left",
-    "prize": "$150",
-    "themes": [
-      "Beginner Friendly",
-      "Machine Learning/AI",
-      "Open Ended"
-    ],
-    "organizer": "AI OpenBuild",
-    "registrations": 573,
-    "invite_only": false,
-    "score": 8,
-    "reason": "Beginner-friendly AI, decent prize"
+    "reason": "Strong AI focus and $15k prize"
   },
   {
     "title": "FRONTIER//26",
@@ -100,7 +43,7 @@
     "location": "Online",
     "online": true,
     "deadline": "Dec 04 - 24, 2026",
-    "time_left": "17 days left",
+    "time_left": "16 days left",
     "prize": "$0",
     "themes": [
       "Machine Learning/AI",
@@ -108,104 +51,48 @@
       "Low/No Code"
     ],
     "organizer": "LoveHack",
-    "registrations": 275,
+    "registrations": 287,
     "invite_only": false,
-    "score": 8,
-    "reason": "ML/AI, low/no-code, beginner-friendly"
+    "score": 9,
+    "reason": "AI focus with low/no-code, beginner-friendly"
   },
   {
-    "title": "Hackstead: Winterfest",
-    "link": "https://hackstead.devpost.com/",
+    "title": "HackTheFashion Global'26",
+    "link": "https://hackthefashion-global-26.devpost.com/",
     "location": "Online",
     "online": true,
-    "deadline": "Dec 06 - 20, 2026",
-    "time_left": "13 days left",
-    "prize": "$2,930",
+    "deadline": "Dec 08 - 31, 2026",
+    "time_left": "22 days left",
+    "prize": "$5,000",
     "themes": [
+      "AR/VR",
       "Beginner Friendly",
       "Machine Learning/AI"
     ],
-    "organizer": "Hackstead",
-    "registrations": 112,
+    "organizer": "AI SKILLS LAB KIET",
+    "registrations": 209,
     "invite_only": false,
-    "score": 8,
-    "reason": "AI+good prize"
+    "score": 9,
+    "reason": "AI/ML, big prize, beginner friendly"
   },
   {
-    "title": "SLAY HACKS",
-    "link": "https://slayy-hacks.devpost.com/",
+    "title": "ConstructEd 2026",
+    "link": "https://constructed-2026.devpost.com/",
     "location": "Online",
     "online": true,
-    "deadline": "Nov 07 - Dec 25, 2026",
-    "time_left": "17 days left",
-    "prize": "$4,500",
-    "themes": [
-      "Beginner Friendly",
-      "Open Ended",
-      "Machine Learning/AI"
-    ],
-    "organizer": "cite & slayy",
-    "registrations": 1271,
-    "invite_only": false,
-    "score": 7,
-    "reason": "Beginner-friendly, decent prize"
-  },
-  {
-    "title": "AWS MSP AI Hackathon",
-    "link": "https://aws-agentic-msp.devpost.com/",
-    "location": "Online",
-    "online": true,
-    "deadline": "Nov 02 - Dec 11, 2026",
-    "time_left": "3 days left",
-    "prize": "$64,000",
-    "themes": [
-      "Machine Learning/AI",
-      "Productivity",
-      "Web"
-    ],
-    "organizer": "AWS",
-    "registrations": 760,
-    "invite_only": false,
-    "score": 7,
-    "reason": "Large prize, but no beginner emphasis"
-  },
-  {
-    "title": "AI Agents for Founders Challenge \u2014 HETIC 2026",
-    "link": "https://ai-agents-founders-hetic-26.devpost.com/",
-    "location": "Online",
-    "online": true,
-    "deadline": "Nov 04 - Dec 18, 2026",
-    "time_left": "10 days left",
-    "prize": "\u20ac1,000",
-    "themes": [
-      "Low/No Code",
-      "Machine Learning/AI",
-      "Productivity"
-    ],
-    "organizer": "HETIC",
-    "registrations": 777,
-    "invite_only": false,
-    "score": 7,
-    "reason": "Beginner-friendly, reasonable prize"
-  },
-  {
-    "title": "Silicon Valley Buildathon",
-    "link": "https://silicon-valley-buildathon.devpost.com/",
-    "location": "Online",
-    "online": true,
-    "deadline": "Nov 08 - Dec 15, 2026",
-    "time_left": "8 days left",
+    "deadline": "Dec 08 - 29, 2026",
+    "time_left": "20 days left",
     "prize": "$500",
     "themes": [
-      "Open Ended",
-      "Beginner Friendly",
-      "Low/No Code"
+      "Education",
+      "Machine Learning/AI",
+      "Open Ended"
     ],
-    "organizer": "Silicon Hacks Team",
-    "registrations": 480,
+    "organizer": "LeapOn",
+    "registrations": 35,
     "invite_only": false,
-    "score": 7,
-    "reason": "Low/no-code beginner-friendly, some AI potential"
+    "score": 9,
+    "reason": "AI/ML core, good prize"
   },
   {
     "title": "BUILD 4 ALL",
@@ -213,7 +100,7 @@
     "location": "Online",
     "online": true,
     "deadline": "Dec 05 - 12, 2026",
-    "time_left": "5 days left",
+    "time_left": "4 days left",
     "prize": "$0",
     "themes": [
       "Beginner Friendly",
@@ -221,219 +108,66 @@
       "Machine Learning/AI"
     ],
     "organizer": "CS4ALL",
-    "registrations": 309,
+    "registrations": 319,
     "invite_only": false,
-    "score": 7,
-    "reason": "ML/AI, beginner-friendly"
+    "score": 8,
+    "reason": "Beginner-friendly AI included"
   },
   {
-    "title": "Codegeist 2026: Build with context. Ship with confidence.",
-    "link": "https://codegeist2026.devpost.com/",
+    "title": "Hackstead: Winterfest",
+    "link": "https://hackstead.devpost.com/",
     "location": "Online",
     "online": true,
-    "deadline": "Oct 27 - Dec 22, 2026",
-    "time_left": "14 days left",
-    "prize": "$120,000",
+    "deadline": "Dec 06 - 20, 2026",
+    "time_left": "11 days left",
+    "prize": "$2,930",
     "themes": [
-      "Machine Learning/AI",
-      "Enterprise",
-      "Productivity"
+      "Beginner Friendly",
+      "Machine Learning/AI"
     ],
-    "organizer": "Atlassian",
-    "registrations": 8595,
+    "organizer": "Hackstead",
+    "registrations": 123,
     "invite_only": false,
-    "score": 6,
-    "reason": "Large prize, but no beginner focus"
+    "score": 8,
+    "reason": "AI/ML, good prize, beginner friendly"
   },
   {
-    "title": "QNX Global Hackathon",
-    "link": "https://qnx.devpost.com/",
+    "title": "AI OpenBuild",
+    "link": "https://ai-openbuild.devpost.com/",
     "location": "Online",
     "online": true,
-    "deadline": "Nov 02 - Dec 15, 2026",
-    "time_left": "7 days left",
-    "prize": "$50,000",
+    "deadline": "Nov 05 - Dec 10, 2026",
+    "time_left": "1 day left",
+    "prize": "$150",
     "themes": [
-      "IoT",
+      "Beginner Friendly",
       "Machine Learning/AI",
       "Open Ended"
     ],
-    "organizer": "QNX",
-    "registrations": 4143,
+    "organizer": "AI OpenBuild",
+    "registrations": 626,
     "invite_only": false,
-    "score": 6,
-    "reason": "Strong prize and AI, but not beginner-friendly"
+    "score": 7,
+    "reason": "Beginner-friendly AI with moderate prize"
   },
   {
-    "title": "Build with AI - PICO Space Program",
-    "link": "https://pico-space-program.devpost.com/",
+    "title": "Silicon Valley Buildathon",
+    "link": "https://silicon-valley-buildathon.devpost.com/",
     "location": "Online",
     "online": true,
-    "deadline": "Nov 18, 2026 - Feb 01, 2027",
-    "time_left": "about 2 months left",
-    "prize": "$51,000",
+    "deadline": "Nov 08 - Dec 15, 2026",
+    "time_left": "7 days left",
+    "prize": "$500",
     "themes": [
-      "AR/VR",
-      "Machine Learning/AI",
-      "Web"
-    ],
-    "organizer": "XR Bootcamp",
-    "registrations": 821,
-    "invite_only": false,
-    "score": 6,
-    "reason": "Good prize, but no beginner focus"
-  },
-  {
-    "title": "GenHacks",
-    "link": "https://genhacks-open.devpost.com/",
-    "location": "Online",
-    "online": true,
-    "deadline": "Nov 01 - Dec 26, 2026",
-    "time_left": "18 days left",
-    "prize": "$CAD 1,050",
-    "themes": [
-      "Beginner Friendly",
-      "IoT",
-      "Machine Learning/AI"
-    ],
-    "organizer": "Shail & Sharaf",
-    "registrations": 1238,
-    "invite_only": false,
-    "score": 6,
-    "reason": "Beginner-friendly, modest prize"
-  },
-  {
-    "title": "Syntax Summit",
-    "link": "https://syntax-summit.devpost.com/",
-    "location": "Online",
-    "online": true,
-    "deadline": "Jul 18, 2026 - Jan 14, 2027",
-    "time_left": "about 1 month left",
-    "prize": "$0",
-    "themes": [
-      "DevOps",
-      "Machine Learning/AI",
-      "Robotic Process Automation"
-    ],
-    "organizer": "Student Organization",
-    "registrations": 510,
-    "invite_only": false,
-    "score": 6,
-    "reason": "ML included but not core focus"
-  },
-  {
-    "title": "AGENTRA 2K26",
-    "link": "https://agentra-2k26.devpost.com/",
-    "location": "Online",
-    "online": true,
-    "deadline": "Dec 04, 2026 - Feb 12, 2027",
-    "time_left": "2 months left",
-    "prize": "$0",
-    "themes": [
-      "Machine Learning/AI",
       "Open Ended",
-      "Productivity"
+      "Beginner Friendly",
+      "Low/No Code"
     ],
-    "organizer": "Innovation Hacks",
-    "registrations": 28,
+    "organizer": "Silicon Hacks Team",
+    "registrations": 507,
     "invite_only": false,
     "score": 6,
-    "reason": "AI/ML focus"
-  },
-  {
-    "title": "Open Agentic Web Challenge",
-    "link": "https://cognizant-agenticweb.devpost.com/",
-    "location": "Online",
-    "online": true,
-    "deadline": "Nov 11, 2026 - Jan 11, 2027",
-    "time_left": "about 1 month left",
-    "prize": "$10,000",
-    "themes": [
-      "Machine Learning/AI",
-      "Web",
-      "Social Good"
-    ],
-    "organizer": "Cognizant",
-    "registrations": 4478,
-    "invite_only": false,
-    "score": 5,
-    "reason": "Good prize, but not beginner-friendly"
-  },
-  {
-    "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
-    "link": "https://cloud9.devpost.com/",
-    "location": "Online",
-    "online": true,
-    "deadline": "Nov 17, 2026 - Jan 12, 2027",
-    "time_left": "about 1 month left",
-    "prize": "$25,000",
-    "themes": [
-      "Databases",
-      "Gaming",
-      "Machine Learning/AI"
-    ],
-    "organizer": "Cloud9",
-    "registrations": 2572,
-    "invite_only": false,
-    "score": 5,
-    "reason": "Decent prize, but not beginner-oriented"
-  },
-  {
-    "title": "Twilio Voice AI Hackathon",
-    "link": "https://twilio.devpost.com/",
-    "location": "Online",
-    "online": true,
-    "deadline": "Dec 01, 2026 - Jan 25, 2027",
-    "time_left": "about 2 months left",
-    "prize": "$30,000",
-    "themes": [
-      "Machine Learning/AI",
-      "Communication",
-      "Voice skills"
-    ],
-    "organizer": "Twilio",
-    "registrations": 2337,
-    "invite_only": false,
-    "score": 5,
-    "reason": "Nice prize, but not beginner-friendly"
-  },
-  {
-    "title": "Teens in AI Global Challenge 2027",
-    "link": "https://teens-in-ai.devpost.com/",
-    "location": "Online",
-    "online": true,
-    "deadline": "Nov 15, 2026 - Feb 15, 2027",
-    "time_left": "2 months left",
-    "prize": "$0",
-    "themes": [
-      "Databases",
-      "Web",
-      "Beginner Friendly"
-    ],
-    "organizer": "Teens in AI",
-    "registrations": 335,
-    "invite_only": false,
-    "score": 5,
-    "reason": "Not AI-focused"
-  },
-  {
-    "title": "Creators AI Winter Challenge ",
-    "link": "https://creators-ai-winter-challenge.devpost.com/",
-    "location": "Online",
-    "online": true,
-    "deadline": "Nov 19 - Dec 09, 2026",
-    "time_left": "1 day left",
-    "prize": "$0",
-    "themes": [
-      "Enterprise",
-      "Fintech",
-      "Productivity"
-    ],
-    "organizer": "Creators AI ",
-    "registrations": 256,
-    "invite_only": false,
-    "score": 5,
-    "reason": "AI but enterprise focus, unclear prizes"
+    "reason": "Open-ended, low/no-code, general tech"
   },
   {
     "title": "HACKRISE'26 ",
@@ -449,328 +183,48 @@
       "Web"
     ],
     "organizer": "Mulearn MBCCET ",
-    "registrations": 72,
+    "registrations": 77,
     "invite_only": false,
-    "score": 5,
-    "reason": "ML/AI, modest prize"
+    "score": 6,
+    "reason": "AI/ML, beginner friendly, modest prize"
   },
   {
-    "title": "TechArenaX Vibe Coding Challenge \u2014 Season 01",
-    "link": "https://techarenax-vcc-s01.devpost.com/",
+    "title": "Syntax Summit",
+    "link": "https://syntax-summit.devpost.com/",
     "location": "Online",
     "online": true,
-    "deadline": "Dec 06 - 09, 2026",
-    "time_left": "1 day left",
-    "prize": "$50",
-    "themes": [
-      "Beginner Friendly"
-    ],
-    "organizer": "TecharenaX",
-    "registrations": 65,
-    "invite_only": false,
-    "score": 5,
-    "reason": "Prize $50, beginner"
-  },
-  {
-    "title": "Build Your First AI App",
-    "link": "https://build-your-first-ai-app.devpost.com/",
-    "location": "Online",
-    "online": true,
-    "deadline": "Oct 27 - Dec 09, 2026",
-    "time_left": "1 day left",
-    "prize": "$0",
-    "themes": [
-      "Education",
-      "Machine Learning/AI",
-      "Web"
-    ],
-    "organizer": "Yasir Insights",
-    "registrations": 1046,
-    "invite_only": false,
-    "score": 4,
-    "reason": "Beginner-friendly but zero prize"
-  },
-  {
-    "title": "AccessED Hacks",
-    "link": "https://accessed-hacks.devpost.com/",
-    "location": "Online",
-    "online": true,
-    "deadline": "Oct 17 - Dec 20, 2026",
-    "time_left": "13 days left",
-    "prize": "$225",
-    "themes": [
-      "Beginner Friendly",
-      "Education",
-      "Social Good"
-    ],
-    "organizer": "AccessEDnpo",
-    "registrations": 420,
-    "invite_only": false,
-    "score": 4,
-    "reason": "Education, not AI"
-  },
-  {
-    "title": "InnovateHER Hackathon: Girls Who Code",
-    "link": "https://hackathon-girls-who-code.devpost.com/",
-    "location": "Online",
-    "online": true,
-    "deadline": "Nov 10 - Dec 13, 2026",
-    "time_left": "5 days left",
-    "prize": "$0",
-    "themes": [
-      "Beginner Friendly",
-      "Open Ended",
-      "Social Good"
-    ],
-    "organizer": "Girls Who Code",
-    "registrations": 327,
-    "invite_only": false,
-    "score": 4,
-    "reason": "Girls who code, no AI"
-  },
-  {
-    "title": "AI for Humanity",
-    "link": "https://ai-for-humanity.devpost.com/",
-    "location": "Online",
-    "online": true,
-    "deadline": "Dec 05 - 27, 2026",
-    "time_left": "19 days left",
-    "prize": "$0",
-    "themes": [
-      "AR/VR",
-      "Beginner Friendly",
-      "Design"
-    ],
-    "organizer": "GlobalInnovationLeague",
-    "registrations": 156,
-    "invite_only": false,
-    "score": 4,
-    "reason": "AI mention, no prize"
-  },
-  {
-    "title": "unihacks",
-    "link": "https://unihacks-youth.devpost.com/",
-    "location": "Online",
-    "online": true,
-    "deadline": "Nov 15, 2026 - Jan 25, 2027",
-    "time_left": "about 2 months left",
-    "prize": "$0",
-    "themes": [
-      "Beginner Friendly",
-      "Education",
-      "Social Good"
-    ],
-    "organizer": "VidOpt LLC",
-    "registrations": 55,
-    "invite_only": false,
-    "score": 4,
-    "reason": "Beginners, education"
-  },
-  {
-    "title": "Code for Humanity",
-    "link": "https://code-for-humanity.devpost.com/",
-    "location": "Online",
-    "online": true,
-    "deadline": "Jul 16, 2026 - Jan 15, 2027",
+    "deadline": "Jul 18, 2026 - Jan 14, 2027",
     "time_left": "about 1 month left",
     "prize": "$0",
     "themes": [
-      "Education",
+      "DevOps",
       "Machine Learning/AI",
-      "Web"
+      "Robotic Process Automation"
     ],
-    "organizer": "nill",
-    "registrations": 1139,
+    "organizer": "Student Organization",
+    "registrations": 515,
     "invite_only": false,
-    "score": 3,
-    "reason": "No prize and not beginner-focused"
+    "score": 5,
+    "reason": "Mixed DevOps/ML, unclear focus"
   },
   {
-    "title": "InnovArt 2027: Art and Technology Hack Day",
-    "link": "https://innovart2027.devpost.com/",
+    "title": "Creators AI Winter Challenge ",
+    "link": "https://creators-ai-winter-challenge.devpost.com/",
     "location": "Online",
     "online": true,
-    "deadline": "Aug 23, 2026 - Jan 02, 2027",
-    "time_left": "25 days left",
+    "deadline": "Nov 19 - Dec 09, 2026",
+    "time_left": "about 8 hours left",
     "prize": "$0",
     "themes": [
-      "Music/Art",
-      "Beginner Friendly",
-      "Open Ended"
-    ],
-    "organizer": "Binnovative",
-    "registrations": 443,
-    "invite_only": false,
-    "score": 3,
-    "reason": "Art focus, no AI"
-  },
-  {
-    "title": "Green Shift Hacks",
-    "link": "https://green-shift-hacks.devpost.com/",
-    "location": "Online",
-    "online": true,
-    "deadline": "Oct 18 - Dec 10, 2026",
-    "time_left": "2 days left",
-    "prize": "$125",
-    "themes": [
-      "Beginner Friendly",
-      "Social Good"
-    ],
-    "organizer": "HackathonForEveryone",
-    "registrations": 386,
-    "invite_only": false,
-    "score": 3,
-    "reason": "Social good, no AI"
-  },
-  {
-    "title": "Taskforge",
-    "link": "https://taskforge.devpost.com/",
-    "location": "Online",
-    "online": true,
-    "deadline": "Oct 17 - Dec 10, 2026",
-    "time_left": "3 days left",
-    "prize": "$0",
-    "themes": [
-      "Beginner Friendly",
-      "Quantum"
-    ],
-    "organizer": "HackathonForEveryone",
-    "registrations": 297,
-    "invite_only": false,
-    "score": 3,
-    "reason": "Quantum, no AI"
-  },
-  {
-    "title": "305 CodeFest Edition December 2026 \u2014 305Hackathons.vercel.app",
-    "link": "https://305codefestdec2026.devpost.com/",
-    "location": "Online",
-    "online": true,
-    "deadline": "Dec 01 - 31, 2026",
-    "time_left": "24 days left",
-    "prize": "$0",
-    "themes": [
-      "Beginner Friendly",
-      "Cybersecurity",
-      "Education"
-    ],
-    "organizer": "COLORSTACKatFIU",
-    "registrations": 66,
-    "invite_only": false,
-    "score": 3,
-    "reason": "Beginner friendly, no AI"
-  },
-  {
-    "title": "Global Open source competition (Elite Coders Winter of Code)",
-    "link": "https://ecwoc.devpost.com/",
-    "location": "Online",
-    "online": true,
-    "deadline": "Nov 29 - Dec 31, 2026",
-    "time_left": "23 days left",
-    "prize": "$0",
-    "themes": [
-      "Beginner Friendly",
-      "Low/No Code",
-      "Open Ended"
-    ],
-    "organizer": "elite coders",
-    "registrations": 49,
-    "invite_only": false,
-    "score": 3,
-    "reason": "Low/no code"
-  },
-  {
-    "title": "Hack4Service: AcessHack",
-    "link": "https://hack4service-neurohack.devpost.com/",
-    "location": "Online",
-    "online": true,
-    "deadline": "Dec 07 - 18, 2026",
-    "time_left": "11 days left",
-    "prize": "$35",
-    "themes": [
-      "Design",
-      "Education",
-      "Health"
-    ],
-    "organizer": "Hack4Service",
-    "registrations": 44,
-    "invite_only": false,
-    "score": 3,
-    "reason": "Health focus"
-  },
-  {
-    "title": "PhysTech 2027: Physical Activity and Technology Hack Day",
-    "link": "https://phystech2027.devpost.com/",
-    "location": "Online",
-    "online": true,
-    "deadline": "Nov 04, 2026 - Jun 26, 2027",
-    "time_left": "7 months left",
-    "prize": "$0",
-    "themes": [
-      "Beginner Friendly",
-      "Health",
-      "Open Ended"
-    ],
-    "organizer": "Binnovative",
-    "registrations": 42,
-    "invite_only": false,
-    "score": 3,
-    "reason": "Health tech"
-  },
-  {
-    "title": "Reddit\u2019s Game of the Day Hackathon",
-    "link": "https://redditgameofday2026.devpost.com/",
-    "location": "Online",
-    "online": true,
-    "deadline": "Nov 11 - Dec 08, 2026",
-    "time_left": "about 13 hours left",
-    "prize": "$35,000",
-    "themes": [
-      "Beginner Friendly",
-      "Gaming"
-    ],
-    "organizer": "reddit",
-    "registrations": 5058,
-    "invite_only": false,
-    "score": 2,
-    "reason": "Lacks AI/ML focus, despite beginner label"
-  },
-  {
-    "title": "Relate by Neo4j Hackathon",
-    "link": "https://relate.devpost.com/",
-    "location": "Online",
-    "online": true,
-    "deadline": "Nov 11 - Dec 11, 2026",
-    "time_left": "4 days left",
-    "prize": "$0",
-    "themes": [
-      "Databases",
-      "Machine Learning/AI",
+      "Enterprise",
+      "Fintech",
       "Productivity"
     ],
-    "organizer": "Neo4j",
-    "registrations": 1590,
+    "organizer": "Creators AI ",
+    "registrations": 269,
     "invite_only": false,
-    "score": 2,
-    "reason": "No prize and not beginner-friendly"
-  },
-  {
-    "title": "SafeSpace Hacks - Judges Needed",
-    "link": "https://safespace-hacks.devpost.com/",
-    "location": "Online",
-    "online": true,
-    "deadline": "Oct 17 - Dec 09, 2026",
-    "time_left": "1 day left",
-    "prize": "$280",
-    "themes": [
-      "Beginner Friendly",
-      "Cybersecurity",
-      "Social Good"
-    ],
-    "organizer": "SafeSpace",
-    "registrations": 665,
-    "invite_only": false,
-    "score": 2,
-    "reason": "Judges only, not AI focus"
+    "score": 5,
+    "reason": "AI in title only, no clear AI focus"
   },
   {
     "title": "HackOut! 2027",
@@ -786,47 +240,48 @@
       "Social Good"
     ],
     "organizer": "BranchOut!",
-    "registrations": 241,
+    "registrations": 243,
     "invite_only": false,
-    "score": 2,
-    "reason": "No AI focus"
+    "score": 5,
+    "reason": "Quantum focus, no AI/ML"
   },
   {
-    "title": "STEM For Tomorrow",
-    "link": "https://stem-for-tomorrow.devpost.com/",
+    "title": "AI for Humanity",
+    "link": "https://ai-for-humanity.devpost.com/",
     "location": "Online",
     "online": true,
-    "deadline": "Nov 30 - Dec 19, 2026",
-    "time_left": "11 days left",
-    "prize": "$100",
+    "deadline": "Dec 05 - 27, 2026",
+    "time_left": "18 days left",
+    "prize": "$0",
     "themes": [
       "AR/VR",
       "Beginner Friendly",
-      "Social Good"
+      "Design"
     ],
     "organizer": "GlobalInnovationLeague",
-    "registrations": 224,
+    "registrations": 162,
     "invite_only": false,
-    "score": 2,
-    "reason": "No AI focus"
+    "score": 5,
+    "reason": "AI name only, no AI/ML work"
   },
   {
-    "title": "Peninsula Innovation Hackathon",
-    "link": "https://peninsula-innovation-hackathon.devpost.com/",
+    "title": "Teens in AI Global Challenge 2027",
+    "link": "https://teens-in-ai.devpost.com/",
     "location": "Online",
     "online": true,
-    "deadline": "Nov 10 - Dec 10, 2026",
-    "time_left": "2 days left",
+    "deadline": "Nov 15, 2026 - Feb 15, 2027",
+    "time_left": "2 months left",
     "prize": "$0",
     "themes": [
-      "Beginner Friendly",
-      "Open Ended"
+      "Databases",
+      "Web",
+      "Beginner Friendly"
     ],
-    "organizer": "bayhacks",
-    "registrations": 81,
+    "organizer": "Teens in AI",
+    "registrations": 356,
     "invite_only": false,
-    "score": 2,
-    "reason": "No AI focus"
+    "score": 4,
+    "reason": "Title suggests AI, but no clear AI focus"
   },
   {
     "title": "Innovate for Impact",
@@ -834,7 +289,7 @@
     "location": "Online",
     "online": true,
     "deadline": "Nov 29 - Dec 18, 2026",
-    "time_left": "10 days left",
+    "time_left": "9 days left",
     "prize": "$0",
     "themes": [
       "AR/VR",
@@ -842,10 +297,67 @@
       "Education"
     ],
     "organizer": "GlobalInnovationLeague",
-    "registrations": 179,
+    "registrations": 183,
     "invite_only": false,
-    "score": 1,
-    "reason": "No AI focus"
+    "score": 4,
+    "reason": "No AI/ML, zero prize"
+  },
+  {
+    "title": "AccessED Hacks",
+    "link": "https://accessed-hacks.devpost.com/",
+    "location": "Online",
+    "online": true,
+    "deadline": "Oct 17 - Dec 20, 2026",
+    "time_left": "11 days left",
+    "prize": "$225",
+    "themes": [
+      "Beginner Friendly",
+      "Education",
+      "Social Good"
+    ],
+    "organizer": "AccessEDnpo",
+    "registrations": 427,
+    "invite_only": false,
+    "score": 3,
+    "reason": "Education only, no AI"
+  },
+  {
+    "title": "InnovateHER Hackathon: Girls Who Code",
+    "link": "https://hackathon-girls-who-code.devpost.com/",
+    "location": "Online",
+    "online": true,
+    "deadline": "Nov 10 - Dec 13, 2026",
+    "time_left": "4 days left",
+    "prize": "$0",
+    "themes": [
+      "Beginner Friendly",
+      "Open Ended",
+      "Social Good"
+    ],
+    "organizer": "Girls Who Code",
+    "registrations": 340,
+    "invite_only": false,
+    "score": 3,
+    "reason": "Girls who code, no AI emphasis"
+  },
+  {
+    "title": "STEM For Tomorrow",
+    "link": "https://stem-for-tomorrow.devpost.com/",
+    "location": "Online",
+    "online": true,
+    "deadline": "Nov 30 - Dec 19, 2026",
+    "time_left": "10 days left",
+    "prize": "$100",
+    "themes": [
+      "AR/VR",
+      "Beginner Friendly",
+      "Social Good"
+    ],
+    "organizer": "GlobalInnovationLeague",
+    "registrations": 241,
+    "invite_only": false,
+    "score": 3,
+    "reason": "No AI/ML content"
   },
   {
     "title": "UrbanForge: Engineering Tomorrow's Cities",
@@ -853,7 +365,7 @@
     "location": "Online",
     "online": true,
     "deadline": "Dec 01 - 28, 2026",
-    "time_left": "20 days left",
+    "time_left": "19 days left",
     "prize": "$0",
     "themes": [
       "AR/VR",
@@ -861,10 +373,10 @@
       "Education"
     ],
     "organizer": "GlobalInnovationLeague",
-    "registrations": 146,
+    "registrations": 148,
     "invite_only": false,
-    "score": 1,
-    "reason": "No AI focus"
+    "score": 3,
+    "reason": "No AI/ML content"
   },
   {
     "title": "Inceptrix 3.0",
@@ -872,7 +384,7 @@
     "location": "Online",
     "online": true,
     "deadline": "Nov 05 - Dec 24, 2026",
-    "time_left": "16 days left",
+    "time_left": "15 days left",
     "prize": "\u20b9 0",
     "themes": [
       "Beginner Friendly",
@@ -880,10 +392,10 @@
       "Web"
     ],
     "organizer": "Tech Council - Jain Univeristy",
-    "registrations": 143,
+    "registrations": 145,
     "invite_only": false,
-    "score": 1,
-    "reason": "No AI focus"
+    "score": 3,
+    "reason": "No AI/ML content"
   },
   {
     "title": "NeuroQuest - Exploring the Science of the Mind",
@@ -891,17 +403,17 @@
     "location": "Online",
     "online": true,
     "deadline": "Dec 05 - 26, 2026",
-    "time_left": "18 days left",
+    "time_left": "17 days left",
     "prize": "$0",
     "themes": [
       "Databases",
       "Design"
     ],
     "organizer": "GlobalInnovationLeague",
-    "registrations": 142,
+    "registrations": 144,
     "invite_only": false,
-    "score": 1,
-    "reason": "No AI focus"
+    "score": 3,
+    "reason": "No AI/ML content"
   },
   {
     "title": "GenomeX: Decoding the Blueprint of Life",
@@ -909,7 +421,7 @@
     "location": "Online",
     "online": true,
     "deadline": "Dec 05 - 26, 2026",
-    "time_left": "18 days left",
+    "time_left": "17 days left",
     "prize": "$0",
     "themes": [
       "AR/VR",
@@ -917,10 +429,10 @@
       "Education"
     ],
     "organizer": "GlobalInnovationLeague",
-    "registrations": 136,
+    "registrations": 137,
     "invite_only": false,
-    "score": 1,
-    "reason": "No AI focus"
+    "score": 3,
+    "reason": "No AI/ML content"
   },
   {
     "title": "BioDiscovery: Exploring the Science of Life",
@@ -938,8 +450,136 @@
     "organizer": "GlobalInnovationLeague",
     "registrations": 130,
     "invite_only": false,
-    "score": 1,
-    "reason": "No AI focus"
+    "score": 3,
+    "reason": "No AI/ML content"
+  },
+  {
+    "title": "TechArenaX Vibe Coding Challenge \u2014 Season 01",
+    "link": "https://techarenax-vcc-s01.devpost.com/",
+    "location": "Online",
+    "online": true,
+    "deadline": "Dec 06 - 09, 2026",
+    "time_left": "about 4 hours left",
+    "prize": "$50",
+    "themes": [
+      "Beginner Friendly"
+    ],
+    "organizer": "TecharenaX",
+    "registrations": 103,
+    "invite_only": false,
+    "score": 3,
+    "reason": "No AI/ML content"
+  },
+  {
+    "title": "Peninsula Innovation Hackathon",
+    "link": "https://peninsula-innovation-hackathon.devpost.com/",
+    "location": "Online",
+    "online": true,
+    "deadline": "Nov 10 - Dec 10, 2026",
+    "time_left": "1 day left",
+    "prize": "$0",
+    "themes": [
+      "Beginner Friendly",
+      "Open Ended"
+    ],
+    "organizer": "bayhacks",
+    "registrations": 88,
+    "invite_only": false,
+    "score": 3,
+    "reason": "No AI/ML content"
+  },
+  {
+    "title": "305 CodeFest Edition December 2026 \u2014 305Hackathons.vercel.app",
+    "link": "https://305codefestdec2026.devpost.com/",
+    "location": "Online",
+    "online": true,
+    "deadline": "Dec 01 - 31, 2026",
+    "time_left": "23 days left",
+    "prize": "$0",
+    "themes": [
+      "Beginner Friendly",
+      "Cybersecurity",
+      "Education"
+    ],
+    "organizer": "COLORSTACKatFIU",
+    "registrations": 74,
+    "invite_only": false,
+    "score": 3,
+    "reason": "Coding only, no AI/ML"
+  },
+  {
+    "title": "unihacks",
+    "link": "https://unihacks-youth.devpost.com/",
+    "location": "Online",
+    "online": true,
+    "deadline": "Nov 15, 2026 - Jan 25, 2027",
+    "time_left": "about 2 months left",
+    "prize": "$0",
+    "themes": [
+      "Beginner Friendly",
+      "Education",
+      "Social Good"
+    ],
+    "organizer": "VidOpt LLC",
+    "registrations": 57,
+    "invite_only": false,
+    "score": 3,
+    "reason": "General hackathon, AI not highlighted"
+  },
+  {
+    "title": "InnovArt 2027: Art and Technology Hack Day",
+    "link": "https://innovart2027.devpost.com/",
+    "location": "Online",
+    "online": true,
+    "deadline": "Aug 23, 2026 - Jan 02, 2027",
+    "time_left": "24 days left",
+    "prize": "$0",
+    "themes": [
+      "Music/Art",
+      "Beginner Friendly",
+      "Open Ended"
+    ],
+    "organizer": "Binnovative",
+    "registrations": 446,
+    "invite_only": false,
+    "score": 2,
+    "reason": "Music/art focus, no AI"
+  },
+  {
+    "title": "Green Shift Hacks",
+    "link": "https://green-shift-hacks.devpost.com/",
+    "location": "Online",
+    "online": true,
+    "deadline": "Oct 18 - Dec 10, 2026",
+    "time_left": "1 day left",
+    "prize": "$125",
+    "themes": [
+      "Beginner Friendly",
+      "Social Good"
+    ],
+    "organizer": "HackathonForEveryone",
+    "registrations": 396,
+    "invite_only": false,
+    "score": 2,
+    "reason": "Social good only, no AI"
+  },
+  {
+    "title": "Taskforge",
+    "link": "https://taskforge.devpost.com/",
+    "location": "Online",
+    "online": true,
+    "deadline": "Oct 17 - Dec 10, 2026",
+    "time_left": "1 day left",
+    "prize": "$0",
+    "themes": [
+      "Beginner Friendly",
+      "Quantum"
+    ],
+    "organizer": "HackathonForEveryone",
+    "registrations": 305,
+    "invite_only": false,
+    "score": 2,
+    "reason": "Quantum focus, no AI"
   },
   {
     "title": "Dev Winter of Creativity",
@@ -947,7 +587,7 @@
     "location": "Online",
     "online": true,
     "deadline": "Dec 02 - 09, 2026",
-    "time_left": "1 day left",
+    "time_left": "about 9 hours left",
     "prize": "$0",
     "themes": [
       "Enterprise",
@@ -955,10 +595,10 @@
       "Productivity"
     ],
     "organizer": "Hackspire AI",
-    "registrations": 80,
+    "registrations": 95,
     "invite_only": false,
-    "score": 1,
-    "reason": "No AI focus"
+    "score": 2,
+    "reason": "No AI/ML content"
   },
   {
     "title": "Global Perceive Drawing Challenge  ",
@@ -966,7 +606,7 @@
     "location": "Online",
     "online": true,
     "deadline": "Nov 23 - Dec 20, 2026",
-    "time_left": "12 days left",
+    "time_left": "11 days left",
     "prize": "$50",
     "themes": [
       "Beginner Friendly",
@@ -974,9 +614,340 @@
       "Music/Art"
     ],
     "organizer": "Perceive",
-    "registrations": 71,
+    "registrations": 74,
+    "invite_only": false,
+    "score": 2,
+    "reason": "No AI/ML focus"
+  },
+  {
+    "title": "Hack4Service: AcessHack",
+    "link": "https://hack4service-neurohack.devpost.com/",
+    "location": "Online",
+    "online": true,
+    "deadline": "Dec 07 - 18, 2026",
+    "time_left": "9 days left",
+    "prize": "$35",
+    "themes": [
+      "Design",
+      "Education",
+      "Health"
+    ],
+    "organizer": "Hack4Service",
+    "registrations": 63,
+    "invite_only": false,
+    "score": 2,
+    "reason": "Design/health, no AI"
+  },
+  {
+    "title": "Global Open source competition (Elite Coders Winter of Code)",
+    "link": "https://ecwoc.devpost.com/",
+    "location": "Online",
+    "online": true,
+    "deadline": "Nov 29 - Dec 31, 2026",
+    "time_left": "22 days left",
+    "prize": "$0",
+    "themes": [
+      "Beginner Friendly",
+      "Low/No Code",
+      "Open Ended"
+    ],
+    "organizer": "elite coders",
+    "registrations": 55,
+    "invite_only": false,
+    "score": 2,
+    "reason": "Open source, no AI"
+  },
+  {
+    "title": "PhysTech 2027: Physical Activity and Technology Hack Day",
+    "link": "https://phystech2027.devpost.com/",
+    "location": "Online",
+    "online": true,
+    "deadline": "Nov 04, 2026 - Jun 26, 2027",
+    "time_left": "7 months left",
+    "prize": "$0",
+    "themes": [
+      "Beginner Friendly",
+      "Health",
+      "Open Ended"
+    ],
+    "organizer": "Binnovative",
+    "registrations": 43,
+    "invite_only": false,
+    "score": 2,
+    "reason": "Health focus, no AI"
+  },
+  {
+    "title": "SafeSpace Hacks - Judges Needed",
+    "link": "https://safespace-hacks.devpost.com/",
+    "location": "Online",
+    "online": true,
+    "deadline": "Oct 17 - Dec 09, 2026",
+    "time_left": "about 8 hours left",
+    "prize": "$280",
+    "themes": [
+      "Beginner Friendly",
+      "Cybersecurity",
+      "Social Good"
+    ],
+    "organizer": "SafeSpace",
+    "registrations": 684,
     "invite_only": false,
     "score": 1,
-    "reason": "No AI focus"
+    "reason": "Judge role, not a participant event"
+  },
+  {
+    "title": "Codegeist 2026: Build with context. Ship with confidence.",
+    "link": "https://codegeist2026.devpost.com/",
+    "location": "Online",
+    "online": true,
+    "deadline": "Oct 27 - Dec 22, 2026",
+    "time_left": "13 days left",
+    "prize": "$120,000",
+    "themes": [
+      "Machine Learning/AI",
+      "Enterprise",
+      "Productivity"
+    ],
+    "organizer": "Atlassian",
+    "registrations": 8996,
+    "invite_only": false
+  },
+  {
+    "title": "Open Agentic Web Challenge",
+    "link": "https://cognizant-agenticweb.devpost.com/",
+    "location": "Online",
+    "online": true,
+    "deadline": "Nov 11, 2026 - Jan 11, 2027",
+    "time_left": "about 1 month left",
+    "prize": "$10,000",
+    "themes": [
+      "Machine Learning/AI",
+      "Web",
+      "Social Good"
+    ],
+    "organizer": "Cognizant",
+    "registrations": 4846,
+    "invite_only": false
+  },
+  {
+    "title": "QNX Global Hackathon",
+    "link": "https://qnx.devpost.com/",
+    "location": "Online",
+    "online": true,
+    "deadline": "Nov 02 - Dec 15, 2026",
+    "time_left": "6 days left",
+    "prize": "$50,000",
+    "themes": [
+      "IoT",
+      "Machine Learning/AI",
+      "Open Ended"
+    ],
+    "organizer": "QNX",
+    "registrations": 4310,
+    "invite_only": false
+  },
+  {
+    "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
+    "link": "https://cloud9.devpost.com/",
+    "location": "Online",
+    "online": true,
+    "deadline": "Nov 17, 2026 - Jan 12, 2027",
+    "time_left": "about 1 month left",
+    "prize": "$25,000",
+    "themes": [
+      "Databases",
+      "Gaming",
+      "Machine Learning/AI"
+    ],
+    "organizer": "Cloud9",
+    "registrations": 2693,
+    "invite_only": false
+  },
+  {
+    "title": "Twilio Voice AI Hackathon",
+    "link": "https://twilio.devpost.com/",
+    "location": "Online",
+    "online": true,
+    "deadline": "Dec 01, 2026 - Jan 25, 2027",
+    "time_left": "about 2 months left",
+    "prize": "$30,000",
+    "themes": [
+      "Machine Learning/AI",
+      "Communication",
+      "Voice skills"
+    ],
+    "organizer": "Twilio",
+    "registrations": 2693,
+    "invite_only": false
+  },
+  {
+    "title": "UGREEN Hackathon 2026 on AI NAS",
+    "link": "https://ugreenhackathon.devpost.com/",
+    "location": "Online",
+    "online": true,
+    "deadline": "Oct 22 - Dec 16, 2026",
+    "time_left": "7 days left",
+    "prize": "$46,000",
+    "themes": [
+      "Lifehacks",
+      "Machine Learning/AI",
+      "Productivity"
+    ],
+    "organizer": "UGREEN",
+    "registrations": 2815,
+    "invite_only": false
+  },
+  {
+    "title": "Arbiter Hacks V1",
+    "link": "https://arbiter-hacks-v1.devpost.com/",
+    "location": "Online",
+    "online": true,
+    "deadline": "Oct 20 - Dec 21, 2026",
+    "time_left": "12 days left",
+    "prize": "$7,800",
+    "themes": [
+      "Beginner Friendly",
+      "Machine Learning/AI",
+      "Open Ended"
+    ],
+    "organizer": "Arbiter ",
+    "registrations": 2068,
+    "invite_only": false
+  },
+  {
+    "title": "Relate by Neo4j Hackathon",
+    "link": "https://relate.devpost.com/",
+    "location": "Online",
+    "online": true,
+    "deadline": "Nov 11 - Dec 11, 2026",
+    "time_left": "2 days left",
+    "prize": "$0",
+    "themes": [
+      "Databases",
+      "Machine Learning/AI",
+      "Productivity"
+    ],
+    "organizer": "Neo4j",
+    "registrations": 1721,
+    "invite_only": false
+  },
+  {
+    "title": "Build with AI - PICO Space Program",
+    "link": "https://pico-space-program.devpost.com/",
+    "location": "Online",
+    "online": true,
+    "deadline": "Nov 18, 2026 - Feb 01, 2027",
+    "time_left": "about 2 months left",
+    "prize": "$51,000",
+    "themes": [
+      "AR/VR",
+      "Machine Learning/AI",
+      "Web"
+    ],
+    "organizer": "XR Bootcamp",
+    "registrations": 866,
+    "invite_only": false
+  },
+  {
+    "title": "SLAY HACKS",
+    "link": "https://slayy-hacks.devpost.com/",
+    "location": "Online",
+    "online": true,
+    "deadline": "Nov 07 - Dec 25, 2026",
+    "time_left": "16 days left",
+    "prize": "$4,500",
+    "themes": [
+      "Beginner Friendly",
+      "Open Ended",
+      "Machine Learning/AI"
+    ],
+    "organizer": "cite & slayy",
+    "registrations": 1292,
+    "invite_only": false
+  },
+  {
+    "title": "GenHacks",
+    "link": "https://genhacks-open.devpost.com/",
+    "location": "Online",
+    "online": true,
+    "deadline": "Nov 01 - Dec 26, 2026",
+    "time_left": "17 days left",
+    "prize": "$CAD 1,050",
+    "themes": [
+      "Beginner Friendly",
+      "IoT",
+      "Machine Learning/AI"
+    ],
+    "organizer": "Shail & Sharaf",
+    "registrations": 1285,
+    "invite_only": false
+  },
+  {
+    "title": "AWS MSP AI Hackathon",
+    "link": "https://aws-agentic-msp.devpost.com/",
+    "location": "Online",
+    "online": true,
+    "deadline": "Nov 02 - Dec 11, 2026",
+    "time_left": "2 days left",
+    "prize": "$64,000",
+    "themes": [
+      "Machine Learning/AI",
+      "Productivity",
+      "Web"
+    ],
+    "organizer": "AWS",
+    "registrations": 780,
+    "invite_only": false
+  },
+  {
+    "title": "Code for Humanity",
+    "link": "https://code-for-humanity.devpost.com/",
+    "location": "Online",
+    "online": true,
+    "deadline": "Jul 16, 2026 - Jan 15, 2027",
+    "time_left": "about 1 month left",
+    "prize": "$0",
+    "themes": [
+      "Education",
+      "Machine Learning/AI",
+      "Web"
+    ],
+    "organizer": "nill",
+    "registrations": 1147,
+    "invite_only": false
+  },
+  {
+    "title": "Build Your First AI App",
+    "link": "https://build-your-first-ai-app.devpost.com/",
+    "location": "Online",
+    "online": true,
+    "deadline": "Oct 27 - Dec 09, 2026",
+    "time_left": "about 8 hours left",
+    "prize": "$0",
+    "themes": [
+      "Education",
+      "Machine Learning/AI",
+      "Web"
+    ],
+    "organizer": "Yasir Insights",
+    "registrations": 1077,
+    "invite_only": false
+  },
+  {
+    "title": "AI Agents for Founders Challenge \u2014 HETIC 2026",
+    "link": "https://ai-agents-founders-hetic-26.devpost.com/",
+    "location": "Online",
+    "online": true,
+    "deadline": "Nov 04 - Dec 18, 2026",
+    "time_left": "9 days left",
+    "prize": "\u20ac1,000",
+    "themes": [
+      "Low/No Code",
+      "Machine Learning/AI",
+      "Productivity"
+    ],
+    "organizer": "HETIC",
+    "registrations": 804,
+    "invite_only": false
   }
 ]
